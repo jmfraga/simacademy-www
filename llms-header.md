@@ -12,5 +12,5 @@ Mantenimiento: la sección "Páginas" se genera automáticamente en cada `npm ru
 
 ## Otros sitios del ecosistema SimAcademy
 
-- [Cursos · landings con fechas y precios](https://info.simacademy.lat/): EuSim 1/2, Actores, Debriefing, Haz Magia con Claude, Mindfulness. Mismo precio dentro y fuera de México, IVA incluido.
+- [Cursos · landings con fechas y precios](https://info.simacademy.lat/): EuSim 1/2, Actores, Debriefing, Haz Magia con IA, Mindfulness. Mismo precio dentro y fuera de México, IVA incluido.
 - [Blog SimAcademy](https://blog.simacademy.lat/): Posts sobre simulación clínica, debriefing, paciente simulado, fidelidad.

@@ -1,16 +1,16 @@
 ---
 title: "Formación de Actores en Simulación Clínica"
 shortTitle: "Formación de Actores"
-description: "54 horas, modalidad mixta, sesión presencial en noviembre 2026. Estándares ASPE + INACSL. SimAcademy + HumanizArte."
+description: "54 horas, modalidad mixta con sesión presencial en CDMX. Estándares ASPE + INACSL. SimAcademy + HumanizArte."
 modality: hibrido
-dates: "20 oct - 3 nov 2026"
+dates: "Próxima cohorte por confirmar"
 duration: "54 horas"
 price: "$6,000 MXN + IVA"
 audience: "Profesionales de la salud y actores que quieran formarse como Pacientes Simulados."
 href: "https://info.simacademy.lat/actores/"
 accent: green
-featured: true
-order: 4
+featured: false
+order: 5
 avalFlasic: "2026.02"
 coBranded: "HumanizArte"
 ---

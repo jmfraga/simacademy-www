@@ -3,14 +3,14 @@ title: "Profundización en Debriefing con Apoyo de IA"
 shortTitle: "Debriefing con IA"
 description: "5 meses, 50 horas, 100% en línea. Marco Steinwachs + PEARLS + TALK con retroalimentación IA sobre tus propios debriefings."
 modality: online
-dates: "Ago - dic 2026"
+dates: "Próxima cohorte por confirmar"
 duration: "5 meses · 50 horas"
 price: "$4,500 MXN + IVA"
 audience: "Facilitadores de simulación, docentes clínicos e instructores que ya facilitan debriefings."
 href: "https://info.simacademy.lat/debriefing/"
 accent: gold
-featured: true
-order: 5
+featured: false
+order: 6
 avalFlasic: "2026.03"
 ---
 

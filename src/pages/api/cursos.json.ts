@@ -139,7 +139,8 @@ function parseDates(raw: string | undefined): { startDate: string | null; endDat
 
 // Static location hints by slug (extracted from course MD bodies where present).
 const LOCATION_HINTS: Record<string, string> = {
-  eusim1sep: 'Centro Médico ABC Santa Fe, CDMX',
+  eusim1: 'Centro Médico ABC Santa Fe, CDMX',
+  eusim1oct: 'Centro Médico ABC Santa Fe, CDMX',
   actores: 'Querétaro',
 };
 
